@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grupo Lía | Arquitectos Logísticos Globales</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#001828',
+                        'primary-container': '#002d47',
+                        secondary: '#ad3300',
+                        tertiary: '#00191f',
+                        surface: '#faf9f9',
+                        'surface-low': '#f4f3f3',
+                        'surface-lowest': '#ffffff',
+                        'on-surface': '#1a1c1c',
+                        'outline-variant': 'rgba(194, 199, 206, 0.15)',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'ambient': '0 8px 32px rgba(26, 28, 28, 0.06)',
+                    },
+                    borderRadius: {
+                        'custom': '0.375rem', /* 6px no-sharp corners rule */
+                    },
+                    letterSpacing: {
+                        'tight-custom': '-0.02em',
+                        'widest-custom': '0.05em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* CSS Puro Adicional para Reglas Específicas */
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+        }
+        
+        .hero-gradient {
+            background: radial-gradient(circle at top right, theme('colors.primary-container') 0%, theme('colors.primary') 100%);
+        }
+
+        .glass-nav {
+            background-color: rgba(250, 249, 249, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        /* Input Ghost Border - No bottom lines */
+        .ghost-input {
+            background-color: theme('colors.surface-low');
+            transition: all 200ms ease;
+        }
+        
+        .ghost-input:focus {
+            background-color: theme('colors.surface-lowest');
+            outline: none;
+            box-shadow: 0 0 0 2px theme('colors.primary');
+        }
+
+        /* Button hover fade */
+        .btn-primary {
+            transition: all 200ms ease;
+        }
+        .btn-primary:hover {
+            box-shadow: inset 0 0 0 100px rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-secondary selection:text-white">
+
+    <nav class="fixed w-full top-0 z-50 glass-nav shadow-ambient transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 py-5 flex justify-between items-center">
+            <a href="#" class="font-display text-primary text-2xl font-bold tracking-tight-custom">
+                GRUPO LÍA<span class="text-secondary">.</span>
+            </a>
+            <div class="hidden md:flex space-x-12">
+                <a href="#servicios" class="font-sans font-semibold text-sm uppercase tracking-widest-custom text-primary hover:text-secondary transition-colors">Servicios</a>
+                <a href="#nosotros" class="font-sans font-semibold text-sm uppercase tracking-widest-custom text-primary hover:text-secondary transition-colors">Nosotros</a>
+                <a href="#contacto" class="font-sans font-semibold text-sm uppercase tracking-widest-custom text-primary hover:text-secondary transition-colors">Contacto</a>
+            </div>
+            <a href="#contacto" class="hidden md:inline-block bg-secondary text-white font-sans font-semibold text-sm py-3 px-6 rounded-custom btn-primary">
+                Cotizar Envío
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero-gradient min-h-[90vh] flex items-center pt-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 w-full">
+            <div class="max-w-3xl">
+                <span class="font-sans font-semibold text-secondary text-sm uppercase tracking-widest-custom mb-6 block">Precisión Logística</span>
+                <h1 class="font-display text-white text-5xl md:text-7xl font-bold tracking-tight-custom leading-[1.1] mb-8">
+                    La Arquitectura de tu Comercio Global.
+                </h1>
+                <p class="font-sans text-surface-low text-lg md:text-xl mb-12 max-w-2xl leading-relaxed">
+                    Autoridad y eficiencia tecnológica en cada etapa de la cadena de suministro. Superamos las barreras aduaneras con diseño estratégico.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6">
+                    <a href="#servicios" class="bg-secondary text-white font-sans font-semibold text-center py-4 px-8 rounded-custom btn-primary">
+                        Explorar Servicios
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="servicios" class="py-32 bg-surface-low">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="mb-20">
+                <h2 class="font-display text-primary text-4xl md:text-5xl font-bold tracking-tight-custom mb-4">Nuestras Soluciones</h2>
+                <p class="font-sans text-on-surface text-lg max-w-2xl">Gestión aduanera estructurada sobre pilares de velocidad, seguridad y transparencia absoluta.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="bg-surface-lowest p-10 rounded-custom transition-all duration-300 hover:shadow-ambient group">
+                    <div class="w-12 h-12 mb-8 text-secondary">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z"></path></svg>
+                    </div>
+                    <h3 class="font-display text-primary text-2xl font-bold mb-4">Gestión Aduanal</h3>
+                    <p class="font-sans text-on-surface leading-relaxed">Liberación rápida y precisa de mercancías, minimizando tiempos muertos en frontera mediante procesos optimizados.</p>
+                </div>
+                <div class="bg-surface-lowest p-10 rounded-custom transition-all duration-300 hover:shadow-ambient group">
+                    <div class="w-12 h-12 mb-8 text-secondary">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.315 48.315 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z"></path></svg>
+                    </div>
+                    <h3 class="font-display text-primary text-2xl font-bold mb-4">Asesoría Legal</h3>
+                    <p class="font-sans text-on-surface leading-relaxed">Estrategias preventivas y correctivas en comercio exterior para asegurar el cumplimiento total de las normativas internacionales.</p>
+                </div>
+                <div class="bg-surface-lowest p-10 rounded-custom transition-all duration-300 hover:shadow-ambient group">
+                    <div class="w-12 h-12 mb-8 text-secondary">
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"></path></svg>
+                    </div>
+                    <h3 class="font-display text-primary text-2xl font-bold mb-4">Transporte Logístico</h3>
+                    <p class="font-sans text-on-surface leading-relaxed">Coordinación end-to-end de fletes terrestres, marítimos y aéreos. Visibilidad completa desde el origen hasta el destino.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="py-32 bg-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2 relative">
+                <div class="bg-surface-low rounded-custom h-[500px] w-full relative z-10 shadow-ambient overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8ed7c50a40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Operaciones logísticas" class="w-full h-full object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-500">
+                </div>
+                <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-primary rounded-custom z-0 hidden lg:block"></div>
+            </div>
+            <div class="lg:w-1/2">
+                <span class="font-sans font-semibold text-secondary text-sm uppercase tracking-widest-custom mb-4 block">El Estándar Lía</span>
+                <h2 class="font-display text-primary text-4xl md:text-5xl font-bold tracking-tight-custom mb-8">No cruzamos fronteras. Las rediseñamos.</h2>
+                <p class="font-sans text-on-surface text-lg mb-8 leading-relaxed">
+                    Grupo Lía nace de la necesidad de elevar el estándar en el rubro aduanero. Sustituimos la incertidumbre por datos estructurados, y los procesos arcaicos por protocolos modernos de alta eficiencia.
+                </p>
+                <div class="flex flex-col gap-6">
+                    <div class="flex items-start gap-4">
+                        <span class="w-2 h-2 mt-2.5 bg-secondary rounded-full"></span>
+                        <p class="font-sans text-on-surface"><strong>Visibilidad Total:</strong> Información clara y sin fricciones en cada paso.</p>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="w-2 h-2 mt-2.5 bg-secondary rounded-full"></span>
+                        <p class="font-sans text-on-surface"><strong>Ejecución Técnica:</strong> Un equipo que entiende el lenguaje del comercio moderno.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-32 bg-primary-container text-surface">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+                <div>
+                    <h2 class="font-display text-white text-4xl md:text-5xl font-bold tracking-tight-custom mb-6">Inicia tu operación.</h2>
+                    <p class="font-sans text-surface-low text-lg mb-12">Conecta directamente con nuestros arquitectos logísticos. Tu carga, nuestra prioridad.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"></path></svg>
+                            <span class="font-sans font-semibold tracking-widest-custom uppercase text-sm">+504 8886-4957</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"></path></svg>
+                            <span class="font-sans font-semibold tracking-widest-custom uppercase text-sm">operaciones@grupolia.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-surface-lowest p-10 rounded-custom shadow-ambient">
+                    <form action="https://formspree.io/f/TU_ID_AQUI" method="POST" class="space-y-6">
+                        <div>
+                            <label class="font-sans font-semibold text-primary text-xs uppercase tracking-widest-custom block mb-2">Nombre de la Empresa</label>
+                            <input type="text" name="empresa" required class="w-full p-4 text-on-surface rounded-custom ghost-input" placeholder="Ej. Logística Global S.A.">
+                        </div>
+                        <div>
+                            <label class="font-sans font-semibold text-primary text-xs uppercase tracking-widest-custom block mb-2">Correo Electrónico</label>
+                            <input type="email" name="email" required class="w-full p-4 text-on-surface rounded-custom ghost-input" placeholder="tu@empresa.com">
+                        </div>
+                        <div>
+                            <label class="font-sans font-semibold text-primary text-xs uppercase tracking-widest-custom block mb-2">Requerimiento</label>
+                            <textarea name="mensaje" rows="4" required class="w-full p-4 text-on-surface rounded-custom ghost-input resize-none" placeholder="Detalla el origen, destino y tipo de carga..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-secondary text-white font-sans font-semibold text-sm py-4 rounded-custom btn-primary">
+                            Enviar Solicitud
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary py-10 border-t border-[rgba(255,255,255,0.05)]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+            <span class="font-display text-surface text-xl font-bold tracking-tight-custom">GRUPO LÍA<span class="text-secondary">.</span></span>
+            <p class="font-sans text-surface-low text-sm opacity-60">© 2026 Grupo Lía. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/50488864957" target="_blank" rel="noopener noreferrer" class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-ambient hover:scale-105 transition-transform duration-300" aria-label="Contactar por WhatsApp">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.099.824z"/></svg>
+    </a>
+
+</body>
+</html>
